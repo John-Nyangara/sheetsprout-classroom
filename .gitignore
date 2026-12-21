@@ -3,6 +3,7 @@
 node_modules/
 .env
 .env.*
+sheetsprout.env
 !.env.example
 /.netlify/
 /netlify-app/dist/

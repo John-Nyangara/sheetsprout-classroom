@@ -40,6 +40,8 @@ Keep the repository private. Only the compiled frontend in `netlify-app/dist` be
 
 Store database credentials in Render only. The public configuration endpoint returns the Supabase URL, publishable key and whether email links are enabled. The API verifies each user's Supabase access token, uses the configured tutor ID for privileged actions and links a learner profile to its first verified sign-in. Use a dedicated database account that owns the private schema and tables.
 
+For a service created with the Render CLI, you can put private settings such as `DATABASE_URL` in a Render secret file called `sheetsprout.env`. The start command reads it from `/etc/secrets` using Node's environment file format. Use one `KEY=value` per line. A value set directly in the Render environment takes precedence. Keep the file out of the Git repository and the frontend.
+
 ### Learner access
 
 For a small class, disable public registration in Supabase and create confirmed learner accounts there after checking each email. Use a separate temporary password for each learner and share it privately. Add the same email to their SheetSprout profile. Creating a profile alone does not send mail or create credentials. The local demo credentials have no production access.
