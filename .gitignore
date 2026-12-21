@@ -11,3 +11,4 @@ sheetsprout.env
 /backend/generated/
 /SheetSprout-deployment.zip
 /.deployment/
+/supabase/.temp/
