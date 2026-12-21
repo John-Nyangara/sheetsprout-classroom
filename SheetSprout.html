@@ -132,10 +132,9 @@ h3 .ic{color:var(--green);height:21px;width:21px}
 #tabs .divide{height:19px;margin:0 6px}
 #tabs .summary{margin-left:auto;font-size:.81rem;padding:0 8px;white-space:nowrap;color:#586a62}
 #tabs button.chip{font-weight:700;margin-left:5px;background:#f6edcd;color:#796021}
-.footer{justify-content:space-between;padding:19px 3px 30px;gap:12px}
-.footer :is(a,button){color:#5a6c65;font-size:.89rem;gap:9px;font-weight:400}
-.footer :is(a,button):hover{color:var(--green);text-decoration:underline;background:transparent}
-.footer .play{color:#6b7e76}
+.footer{justify-content:flex-end;padding:19px 3px 30px}
+.footer button{color:#5a6c65;font-size:.89rem;gap:9px;font-weight:400}
+.footer button:hover{color:var(--green);text-decoration:underline;background:transparent}
 body.expanded{overflow:hidden}
 .expanded .card.book{position:fixed;inset:0;border:0;border-radius:0;z-index:20;min-height:0}
 .free .content{grid-template-columns:1fr}
@@ -190,7 +189,7 @@ kbd{background:#f3f6f5;color:#42574f;border:1px solid var(--line);font-size:.88r
 @media(max-width:1090px){.wrap{width:95%}.content{grid-template-columns:316px minmax(0,1fr)}.bar{gap:10px}.right{gap:10px}.toolbar{flex-wrap:wrap;gap:1px 2px}.toolbar button{min-width:30px}.track{display:none}.booktitle{padding:0 12px 0 16px}.actions{gap:4px}#saved span{display:none}#sheet{font-size:.9rem}.hero{height:140px}.lesson{padding:20px}.booktitle h2{font-size:1.07rem}.actions .divide{margin:0 2px}}
 @media(max-height:810px) and (min-width:881px){.bar{height:66px}.titleRow{margin:20px 0}.hero{height:138px}.lesson{padding:18px 23px 22px}#lessonName{margin:8px 0}.lesson p{line-height:1.48}.task{margin-top:16px;padding-top:16px}#hint{margin:9px 0 13px -5px}.footer{padding-top:14px}.booktitle{height:55px}#check{height:47px}.card.book{min-height:535px}}
 @media(max-width:880px){.wrap{width:93%}.bar{height:auto;display:grid;grid-template-columns:1fr auto;gap:9px;padding:13px 0 10px}.track{display:block}.right{justify-self:end}nav{grid-area:2/1/3/3;justify-content:space-between}nav button{flex:1;font-size:.9rem;gap:7px}.titleRow{margin:18px 0}.content{grid-template-columns:1fr;gap:16px}#sidebar{display:block;position:relative}.hero{position:absolute;right:0;top:0;width:160px;height:80px;border:none;border-radius:0 0 0 30px}.lesson{padding:18px 22px}#lessonName{font-size:1.5rem;margin:8px 145px 14px 0}.task{margin-top:14px;padding-top:13px}.task p{margin-top:5px}.lesson p{line-height:1.45}#hint{margin:7px 0 10px -5px}.card.book{height:550px;min-height:0}.free .card.book{height:calc(100dvh - 245px);min-height:500px}.hero img{max-height:80px}.booktitle{height:55px}#saved span{display:inline}.footer{margin-bottom:4px}.toolbar{gap:2px}.toolbar button{min-width:32px}.toolbar .divide{margin:0 2px}.expanded .toolbar{max-height:27dvh}.expanded .sheetarea{min-height:0}#check{min-height:42px;height:auto;padding:10px}.sheetarea{min-height:0}}
-@media(max-width:580px){.logo{font-size:1.28rem;gap:6px}.logo img{width:29px;height:29px}.progress{gap:5px;padding:5px;font-size:.85rem}.right{gap:5px}.right .track,.right .divide{display:none}.right .cup{width:19px}.right .help{width:20px!important}nav button{font-size:.84rem;gap:5px;padding:9px 4px}nav .ic{width:16px;height:16px}.titleRow h1{font-size:1.36rem;letter-spacing:-.035em}.titleRow{gap:8px}.titleRow button{font-size:.84rem;padding:9px 11px;gap:6px}.titleRow .down{display:none}.hero{width:116px;height:72px}.hero img{max-height:65px}.lesson{padding:16px 17px}#lessonName{font-size:1.35rem;margin:7px 96px 11px 0}#lessonN,.time{font-size:.75rem}.meta{gap:7px}.time:before{margin-right:1px}.task{margin-top:11px;padding-top:10px}.card.book{height:530px}.toolbar{padding:4px;gap:1px;justify-content:flex-start}.toolbar button{min-width:30px}.toolbar .divide{margin:0 1px}.toolbar [data-do=zoom]{min-width:52px}.booktitle h2{font-size:1rem;gap:7px}.booktitle .sheet{width:20px}.actions button.reset{padding:6px}.actions{gap:0}.actions button.reset span,#saved span{display:none}.actions .divide{margin:0 2px}#saved{margin:0 5px 0 0}.footer :is(a,button){font-size:.8rem;gap:5px}.footer .ic{width:17px}.footer{gap:8px}#tabs{padding:0 5px;min-height:43px;gap:2px}#tabs button{padding:5px 9px}.formulaBar label{width:93px;padding:0 8px 0 13px}.formulaBar .formula{margin:0 9px}.formulaBar input{font-size:1rem}.booktitle{padding:0 7px 0 12px}.editor{font-size:16px}.card{border-radius:15px}dialog{padding:0 16px 19px}.listitem{gap:10px;font-size:.92rem}.listitem small{font-size:.8rem}.logo,.bar,.titleRow{min-width:0}#visual{inset:6px auto auto 6px;width:calc(100% - 12px);max-height:calc(100% - 12px);padding:10px}}
+@media(max-width:580px){.logo{font-size:1.28rem;gap:6px}.logo img{width:29px;height:29px}.progress{gap:5px;padding:5px;font-size:.85rem}.right{gap:5px}.right .track,.right .divide{display:none}.right .cup{width:19px}.right .help{width:20px!important}nav button{font-size:.84rem;gap:5px;padding:9px 4px}nav .ic{width:16px;height:16px}.titleRow h1{font-size:1.36rem;letter-spacing:-.035em}.titleRow{gap:8px}.titleRow button{font-size:.84rem;padding:9px 11px;gap:6px}.titleRow .down{display:none}.hero{width:116px;height:72px}.hero img{max-height:65px}.lesson{padding:16px 17px}#lessonName{font-size:1.35rem;margin:7px 96px 11px 0}#lessonN,.time{font-size:.75rem}.meta{gap:7px}.time:before{margin-right:1px}.task{margin-top:11px;padding-top:10px}.card.book{height:530px}.toolbar{padding:4px;gap:1px;justify-content:flex-start}.toolbar button{min-width:30px}.toolbar .divide{margin:0 1px}.toolbar [data-do=zoom]{min-width:52px}.booktitle h2{font-size:1rem;gap:7px}.booktitle .sheet{width:20px}.actions button.reset{padding:6px}.actions{gap:0}.actions button.reset span,#saved span{display:none}.actions .divide{margin:0 2px}#saved{margin:0 5px 0 0}.footer button{font-size:.8rem;gap:5px}.footer .ic{width:17px}#tabs{padding:0 5px;min-height:43px;gap:2px}#tabs button{padding:5px 9px}.formulaBar label{width:93px;padding:0 8px 0 13px}.formulaBar .formula{margin:0 9px}.formulaBar input{font-size:1rem}.booktitle{padding:0 7px 0 12px}.editor{font-size:16px}.card{border-radius:15px}dialog{padding:0 16px 19px}.listitem{gap:10px;font-size:.92rem}.listitem small{font-size:.8rem}.logo,.bar,.titleRow{min-width:0}#visual{inset:6px auto auto 6px;width:calc(100% - 12px);max-height:calc(100% - 12px);padding:10px}}
 @media(max-width:375px){.hero{width:90px}.time,.titleRow button .list,nav .ic,#saved{display:none}.toolbar button{min-width:28px}.bar{gap:6px}.titleRow h1{font-size:1.23rem}#tabs button{padding:5px 7px}}
 #visual{width:min(655px,calc(100% - 30px))}
 .baritem{min-width:68px}
@@ -608,8 +607,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
    <div id="tabs"></div>
   </section>
  </div>
- <div class="footer"><a id="video" target="_blank" rel="noopener noreferrer"><i data-icon="play"></i><span>Watch this topic</span></a>
- <button data-do="shortcuts"><i data-icon="keyboard"></i>Keyboard shortcuts</button></div>
+ <div class="footer">
+  <button data-do="shortcuts"><i data-icon="keyboard"></i>Keyboard shortcuts</button>
+ </div>
 </main>
 <dialog id="dialog" aria-labelledby="modalTitle"></dialog>
 <div id="notice" role="status" hidden></div>
@@ -785,82 +785,82 @@ const products=[
 ];
 const fields=['Product','Category','Units sold','Price (KSh)','Sales (KSh)'];
 const lessons=[
- ['Meet the grid',2,386,
+ ['Meet the grid',2,
  'A cell is where a column and a row meet. Read the column letter first, then the row number. For example, <code>B2</code> contains “Fruit”.',
  'The stall sold <strong>18</strong> bananas. Select cell <code>C4</code>, type <code>18</code> and press <strong>Enter</strong>.',
  'Follow column C down to row 4. You can also enter C4 in the small address box beside <i>fx</i> and press Enter.',
  'C4 now records 18 bananas. You’ve entered your first sale.','C4'],
- ['Format prices',3,604,
+ ['Format prices',3,
  'A number format changes how a value looks. The price stays numeric, so you can still calculate with it.',
  'Select <code>D2:D9</code> by dragging from the first price to the last. Choose <strong>KSh</strong> on the toolbar.',
  'You can also type D2:D9 in the address box and press Enter. Then use KSh. Avoid typing a currency label in each cell.',
  'The prices now show Kenyan shillings and still work in formulas.','D2'],
- ['Calculate sales',3,1333,
+ ['Calculate sales',3,
  'Begin a formula with <code>=</code>. Use <code>*</code> to multiply. Referencing cells lets the result update when a number changes.',
  'In <code>E2</code>, multiply the mango units in <code>C2</code> by the price in <code>D2</code>. Press <strong>Enter</strong>.',
  'Enter =C2*D2 in E2. Try changing the number of mangoes after checking your answer.',
  'The formula multiplies units by price. Change either input and the sales figure updates.','E2'],
- ['Fill a formula down',3,1553,
+ ['Fill a formula down',3,
  'When you copy a formula down a row, its relative references move down too. That saves you from writing a new formula for every product.',
  'Select <code>E2:E9</code>, including the mango formula. Use <strong>Fill down</strong> in the toolbar to calculate all eight sales.',
  'Type E2:E9 in the address box and press Enter. Choose the toolbar icon with a down chevron inside a box, or press Ctrl+D.',
  'Each formula now uses the units and price from its own row. Select E9 to see the change.','E2'],
- ['Add up sales',3,1420,
+ ['Add up sales',3,
  'The SUM function adds a range of numbers. A colon joins the first cell and the last cell of the range, including both ends.',
  'In <code>E10</code>, use <strong>SUM</strong> to add the sales from <code>E2</code> through <code>E9</code>.',
  'Enter =SUM(E2:E9) in E10. Leave E10 itself out of the range to avoid a circular reference.',
  'The total includes all eight products and will update when sales change.','E10'],
- ['Find the average',3,1374,
+ ['Find the average',3,
  'AVERAGE adds the numbers in a range and divides by how many numbers it found. Here each row represents one product.',
  'In <code>C10</code>, use <strong>AVERAGE</strong> to find the mean number of units sold per product from <code>C2:C9</code>.',
  'Enter =AVERAGE(C2:C9) in C10. This question is about quantities, so use column C.',
  'An average describes a typical quantity across products. It can include a fraction.','C10'],
- ['Lock a reference',4,1553,
+ ['Lock a reference',4,
  'The stall saves 10% of each sale. Dollar signs keep a reference fixed when a formula is copied. For example, <code>$B$2</code> always points to B2.',
  'In <code>F2</code>, multiply <code>E2</code> by the rate in <code>B11</code>. Lock the rate, then fill <code>F2:F9</code> down.',
  'Use =E2*$B$11 in F2. Select F2:F9 using the address box. Choose Fill down in the toolbar.',
  'The sales reference changes for each row, while the savings rate stays locked to B11.','F2'],
- ['Look up a price',5,1772,
+ ['Look up a price',5,
  'VLOOKUP searches the first column of a range and returns a value from the same row. Use FALSE for an exact match. A sheet name and ! point to another tab.',
  'Check the <strong>Prices</strong> tab. In <code>D4</code> on <strong>Sales</strong>, look up <code>A4</code> in <code>Prices!A2:B9</code> and return column 2.',
  'On Sales, enter =VLOOKUP(A4,Prices!A2:B9,2,FALSE) in D4. The missing banana price will also update E4.',
  'The banana price comes directly from the Prices tab. E4 uses it to calculate sales.','D4'],
- ['Sort by sales',3,2037,
+ ['Sort by sales',3,
  'Sorting changes the order of records. Move complete rows together to keep each product paired with its price and quantity.',
  'Use <strong>Sort</strong> in the toolbar. Sort the market table by <strong>Sales (KSh)</strong> from largest to smallest.',
  'Select Sales (KSh) as the column and choose Largest to smallest. Check that Rice appears first.',
  'Rice leads the stall in revenue even though it sold the fewest units.','E2'],
- ['Filter a category',3,2076,
+ ['Filter a category',3,
  'A filter temporarily hides rows that don’t match a condition. Clear the filter to see all the products again.',
  'Use <strong>Filter</strong> in the toolbar to display only rows where <strong>Category</strong> is <strong>Fruit</strong>.',
  'Choose Category, then Fruit. Four products should remain visible. Keep the filter on while checking.',
  'You isolated the four fruit products. Clear the filter to bring the other rows back.','B2'],
- ['Compare with a chart',4,2199,
+ ['Compare with a chart',4,
  'A column chart makes differences easier to see. Use a product name as each label and a number for the height of each column.',
  'Open <strong>Chart</strong>. Create a <strong>Column</strong> chart with <strong>Product</strong> as labels and <strong>Units sold</strong> as values.',
  'Use the three-bar icon. Choose Product, Units sold and Column, then create the chart. The tallest column should be Tomatoes.',
  'Tomatoes sold the most units. Compare this with the sales ranking from lesson 9.','A2'],
- ['Build a pivot table',5,2349,
+ ['Build a pivot table',5,
  'A pivot table groups rows and summarises a number for each group. You can compare categories without adding individual products by hand.',
  'Open <strong>Pivot table</strong>. Group rows by <strong>Category</strong> and summarise <strong>Sales (KSh)</strong> using <strong>SUM</strong>.',
  'Use the divided grid icon on the toolbar. Choose Category for rows, Sales (KSh) for values and SUM for the calculation.',
  'The three totals reveal which category brings in the most money. You’ve built a pivot table.','A2'],
- ['Clean category names',4,null,
+ ['Clean category names',4,
  'Extra spaces can split one category into separate groups. <code>TRIM</code> removes leading and trailing spaces and reduces repeated spaces between words.',
  'Select <code>B2</code> to inspect the spaces. In <code>F2</code>, use <strong>TRIM</strong> on B2, then fill down through <code>F9</code>.',
  'Type =TRIM(B2) in F2. Select F2:F9 and choose Fill down.',
  'The cleaned column now has three consistent categories. You can group these labels together.','F2'],
- ['Count busy products',4,null,
+ ['Count busy products',4,
  '<code>COUNTIF</code> counts cells that meet a condition. Enclose a comparison in quotes, as in <code>"&gt;10"</code>.',
  'Use <strong>COUNTIF</strong> in <code>C10</code> to count products with at least 20 units sold. Include products with exactly 20 units.',
  'Use =COUNTIF(C2:C9,">=20"). The equals sign includes maize.',
  'Four products sold at least 20 units. That is half of the eight products.','C10'],
- ['Total one category',4,null,
+ ['Total one category',4,
  '<code>SUMIF</code> checks one range for a match and adds the corresponding amounts in another range.',
  'In <code>E10</code>, use <strong>SUMIF</strong> to calculate revenue for Grain only. Match the categories in column B to the sales in column E.',
  'Try =SUMIF(B2:B9,"Grain",E2:E9). The two ranges should start and end on the same rows.',
  'Maize and rice brought in KSh 2,340 together. Compare that with the total for Fruit.','E10'],
- ['Flag strong sales',5,null,
+ ['Flag strong sales',5,
  '<code>IF</code> tests a condition and returns one result when it is true and another when it is false. Put text results in double quotes.',
  'In <code>F2</code> use <strong>IF</strong> to label sales of KSh 500 or more as <strong>High</strong> and the rest as <strong>Low</strong>. Fill through <code>F9</code>.',
  'Enter =IF(E2>=500,"High","Low") in F2, select F2:F9 and fill down.',
@@ -1219,7 +1219,6 @@ const paths={
  reset:'<path d="M3 11a9 9 0 1 1 2 7M3 5v6h6"/>',
  expand:'<path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/>',
  shrink:'<path d="M3 9h6V3m6 0v6h6m0 6h-6v6m-6 0v-6H3"/>',
- play:'<rect x="1" y="4" width="22" height="16" rx="5" fill="currentColor" stroke="none"/><path fill="white" stroke="none" d="m10 8 6 4-6 4z"/>',
  keyboard:'<rect x="1.5" y="5" width="21" height="14" rx="2"/><path d="M5 9h.2m3.3 0h.2m3.3 0h.2m3.3 0h.2m3.3 0h.2M5 12h.2m3.3 0h.2m3.3 0h.2m3.3 0h.2m3.3 0h.2M8 15.5h8"/>',
  check:'<path d="m5 12 4.5 5L19 7" stroke-width="2.4"/>',
  ok:'<circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6" stroke-width="2.2"/>',
@@ -1317,23 +1316,19 @@ function enterLesson(n,reset=false){
  showView(n<0?'free':'learn');
  id=model.id=n;if(n>=0)model.last=n;
  book=reset?setup(id):model.books[id]||setup(id);
- const free=n<0,L=lessons[n];
+ const free=n<0,[name,minutes,intro,task,tip,,target]=lessons[n]||[];
  $('bookname').textContent='Market sales';
  $('title').textContent=free?'Practice playground':'Google Sheets for beginners';
  $('outline').innerHTML=free?icon('book')+'Resume lessons':icon('list')+'<span>All lessons</span>'+icon('down');
  $('outline').dataset.do=free?'learn':'outline';
  if(!free){
    $('lessonN').textContent='Lesson '+(n+1)+' of '+lessons.length;
-   $('time').textContent=L[1]+' min';
-   $('lessonName').textContent=L[0];$('intro').innerHTML=L[3];$('task').innerHTML=L[4];
-   $('tip').textContent=L[5];$('tip').hidden=true;
+   $('time').textContent=minutes+' min';
+   $('lessonName').textContent=name;$('intro').innerHTML=intro;$('task').innerHTML=task;
+   $('tip').textContent=tip;$('tip').hidden=true;
    $('hint').setAttribute('aria-expanded','false');$('hint').querySelector('span').textContent='Show hint';
  }
- $('video').hidden=!free&&L[2]===null;
- $('video').href='https://www.youtube.com/watch?v=TENAbUa-R-w&t='+(free?0:L[2])+'s';
- $('video').title='Kevin Stratvert · Google Sheets Tutorial for Beginners on YouTube';
- $('video').querySelector('span').textContent=free?'Watch the tutorial':'Watch this topic';
- start=end=(book.tab===0&&!free)?L[7]:'A1';
+ start=end=(book.tab===0&&!free)?target:'A1';
  past=[];future=[];hideVis=false;progress();clearResult();
  if(!free&&model.done.includes(id)&&!mark(id,book)){passed=true;checkLabel()}
  save();draw();grid.scrollTop=0;grid.scrollLeft=0;reveal();
@@ -1393,7 +1388,7 @@ function resizeGrid(){
 }
 function draw(){
  s=book.sheets[book.tab];get=calculate(book);
- const target=id>=0&&book.tab===0?lessons[id][7]:'';
+ const target=id>=0&&book.tab===0?lessons[id][6]:'';
  const top=grid.scrollTop,left=grid.scrollLeft;
  let html='<colgroup>'+'<col>'.repeat(NC+1)+'</colgroup><thead><tr><th></th>'+[...COLS.slice(0,NC)].map((x,i)=>'<th scope="col" data-col="'+i+'">'+x+'</th>').join('')+'</tr></thead><tbody>';
  const limit=tableEnd();
@@ -1635,7 +1630,7 @@ function wantCheck(){
  if(passed&&!model.done.includes(id)){model.done.push(id);progress()}
  save();
  $('feedback').hidden=false;$('feedback').className=passed?'good':'';
- $('feedback').innerHTML='<b>'+(passed?'That’s right!':'Try again')+'</b>'+esc(reason||lessons[id][6]);
+ $('feedback').innerHTML='<b>'+(passed?'That’s right!':'Try again')+'</b>'+esc(reason||lessons[id][5]);
  if(passed)$('feedback').innerHTML+=handInLink(id);
  if(passed){$('tip').hidden=true;$('hint').setAttribute('aria-expanded','false');$('hint').querySelector('span').textContent='Show hint'}
  checkLabel();$('check').scrollIntoView({block:'nearest'});
@@ -1654,7 +1649,7 @@ function outline(){
  }).join(''))
 }
 function help(){
- modal('Using SheetSprout','<p>Learn Google Sheets with a small practice workbook. Each lesson has its own copy. Switch to the playground to experiment independently.</p><h3>Work on a project</h3><p>Choose Projects, pick a dataset and complete the three tasks. Use a hint for a clue, then a second clue or a worked solution. Check your work before taking the quiz. Your written recommendation is for your tutor to review.</p><h3>Teach a session</h3><p>Choose Tutor to see a plan, print a learner handout, download the starter CSV or check a quiz. Use Lesson progress to see answer checks, mistakes and hints. From Tutor, choose a learner and assign a lesson or project. Learners use My work to turn in homework and read feedback. Local profiles share a browser. The hosted classroom uses signed-in accounts and keeps its records separately.</p><h3>Enter data</h3><p>Click a cell and type, or double-click to edit its contents. On touchscreens, tap a cell. Press Enter or tap outside to save.</p><h3>Select a range</h3><p>Drag between cells, Shift-click the end cell, or type a range such as <code>D2:D9</code> in the address box to the left of <i>fx</i> and press Enter. Use the address box on mobile.</p><h3>Practise with the workbook</h3><p>Try the formulas in the guide. Sort, filters, charts and pivots use the table starting at A1 with a header row and entries in columns A and B. This simulator supports 16 columns and 80 rows per sheet. It saves work in this browser when storage is available. Download the visible values as CSV to import them into Google Sheets.</p><h3>More resources</h3><p>The first 12 lessons follow topics from <a href="https://www.youtube.com/watch?v=TENAbUa-R-w" target="_blank" rel="noopener noreferrer">Kevin Stratvert’s Google Sheets tutorial</a>. For the full app, see the <a href="https://support.google.com/docs/topic/9054603" target="_blank" rel="noopener noreferrer">Google Sheets help centre</a>.</p><button class="outline" data-do="shortcuts">Keyboard shortcuts</button>')
+ modal('Using SheetSprout','<p>Learn Google Sheets with a small practice workbook. Each lesson has its own copy. Switch to the playground to experiment independently.</p><h3>Work on a project</h3><p>Choose Projects, pick a dataset and complete the three tasks. Use a hint for a clue, then a second clue or a worked solution. Check your work before taking the quiz. Your written recommendation is for your tutor to review.</p><h3>Teach a session</h3><p>Choose Tutor to see a plan, print a learner handout, download the starter CSV or check a quiz. Use Lesson progress to see answer checks, mistakes and hints. From Tutor, choose a learner and assign a lesson or project. Learners use My work to turn in homework and read feedback. Local profiles share a browser. The hosted classroom uses signed-in accounts and keeps its records separately.</p><h3>Enter data</h3><p>Click a cell and type, or double-click to edit its contents. On touchscreens, tap a cell. Press Enter or tap outside to save.</p><h3>Select a range</h3><p>Drag between cells, Shift-click the end cell, or type a range such as <code>D2:D9</code> in the address box to the left of <i>fx</i> and press Enter. Use the address box on mobile.</p><h3>Practise with the workbook</h3><p>Try the formulas in the guide. Sort, filters, charts and pivots use the table starting at A1 with a header row and entries in columns A and B. This simulator supports 16 columns and 80 rows per sheet. It saves work in this browser when storage is available. Download the visible values as CSV to import them into Google Sheets.</p><h3>More help</h3><p>Visit the <a href="https://support.google.com/docs/topic/9054603" target="_blank" rel="noopener noreferrer">Google Sheets help centre</a>.</p><button class="outline" data-do="shortcuts">Keyboard shortcuts</button>')
 }
 function shortcuts(){
  modal('Keyboard shortcuts','<p>Select a cell first. Use ⌘ in place of Ctrl on a Mac.</p>'+[['Move between cells','Arrow keys'],['Extend selection','Shift + arrows'],['Edit selected cell','Enter or F2'],['Confirm and move down','Enter'],['Move right','Tab'],['Cancel edit','Esc'],['Clear selection contents','Delete'],['Bold or italic','Ctrl+B / Ctrl+I'],['Fill down','Ctrl+D'],['Copy or paste','Ctrl+C / Ctrl+V'],['Undo or redo','Ctrl+Z / Ctrl+Y']].map(([a,b])=>'<div class="row">'+a+'<kbd>'+b+'</kbd></div>').join(''))
@@ -2135,7 +2130,6 @@ function openProject(i,reset=false){
  $('bookname').textContent=p.sheet;
  $('outline').innerHTML=icon('case')+'All projects';
  $('outline').dataset.do='projects';
- $('video').hidden=true;
  past=[];future=[];passed=false;hideVis=false;
  start=end=book.tab===0&&!book.sheets[0].filter?'E2':'A1';
  progress();save();renderBrief();draw();grid.scrollLeft=grid.scrollTop=0;reveal();
