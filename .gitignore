@@ -1,0 +1,12 @@
+/.sites-checkout/
+/.sheetsprout-build.tar
+node_modules/
+.env
+.env.*
+!.env.example
+/.netlify/
+/netlify-app/dist/
+/netlify-app/dev-dist/
+/backend/generated/
+/SheetSprout-deployment.zip
+/.deployment/

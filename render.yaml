@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: sheetsprout-api
+    runtime: node
+    plan: free
+    buildCommand: npm --prefix backend ci --omit=dev && npm --prefix backend run build
+    startCommand: npm --prefix backend start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: APP_ORIGIN
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: TUTOR_USER_ID
+        sync: false
