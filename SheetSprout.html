@@ -1250,8 +1250,10 @@ const $=id=>document.getElementById(id);
 const esc=v=>String(v).replace(/[&<>'"]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[x]));
 const grid=$('grid'),table=$('sheet'),fm=$('formula'),address=$('address'),dialog=$('dialog');
 const hosted=false;
-const storeKey='sprout:offline:1',classKey='sprout:class:2',clone=structuredClone;
-let model=newProgress(),localOK=true,roster=[],current=null,isTutor=!hosted,screen='',rosterFilter='';
+const solo=false;
+const classroomLink=false;
+const storeKey='sprout:offline:1',classKey=solo?'sprout:practice:1':'sprout:class:2',clone=structuredClone;
+let model=newProgress(),localOK=true,roster=[],current=null,isTutor=!hosted&&!solo,screen='',rosterFilter='';
 let syncTimer,syncQueue=Promise.resolve(),syncIssue='',pending=new Set(),lastSaved=new Map();
 let activeProject=null,planIndex=0;
 let id,book,s,get,start,end,editor,dragging=false,past=[],future=[],messageTimer,passed=false,hideVis=false,copyBuffer;
@@ -1758,7 +1760,7 @@ function persistClass(){
  catch{localOK=false;toast('This browser could not save. Keep this tab open.')}
 }
 function syncLabel(){
- const message=hosted?(syncIssue?'Unsaved changes':pending.size?'Saving…':'Synced'):localOK?'Saved locally':'Session only';
+ const message=hosted?(syncIssue?'Unsaved changes':pending.size?'Saving…':'Synced'):!localOK?'Session only':solo?'Saved in this browser only':'Saved locally';
  $('saved').innerHTML=icon('saved')+'<span>'+message+'</span>';
  $('saved').title=syncIssue||message;
  if($('syncLabel'))$('syncLabel').textContent=message;
@@ -1870,10 +1872,10 @@ async function startClassroom(){
    return;
  }
  let stored,old;
- try{stored=JSON.parse(localStorage.getItem(classKey));old=JSON.parse(localStorage.getItem(storeKey))}catch{localOK=false}
+ try{stored=JSON.parse(localStorage.getItem(classKey));if(!solo)old=JSON.parse(localStorage.getItem(storeKey))}catch{localOK=false}
  if(stored?.roster?.length)roster=stored.roster;
  else{
-   const p=learnerRecord('first','Learner 1','',old?.books&&Array.isArray(old.done)?old:newProgress());
+   const p=learnerRecord('first',solo?'Practice':'Learner 1','',old?.books&&Array.isArray(old.done)?old:newProgress());
    for(const [i,r] of Object.entries(p.model.projects))if(r.feedback)p.notes[i]=r.feedback;
    roster=[p];
  }
@@ -1894,7 +1896,7 @@ function classBar(){
  const n=current.homework.filter(h=>['assigned','returned'].includes(h.status)).length;
  b.innerHTML=`<div class="wrap">
   ${isTutor?`<button data-do="switchProfile" title="Switch learner">${icon('tutor')}<span>${esc(current.name)}</span>${icon('down')}</button>`:`<b>${esc(current.name)}</b>`}
-  <button data-do="home" class="${screen==='home'?'here':''}">${icon('list')}My work ${n?`<strong>${n}</strong>`:''}</button>
+  ${solo?(classroomLink?'<a href="/">Class sign-in</a>':''):`<button data-do="home" class="${screen==='home'?'here':''}">${icon('list')}My work ${n?`<strong>${n}</strong>`:''}</button>`}
   <small id="syncLabel"></small>
   ${hosted?`<button class="icon" data-do="refresh" aria-label="Refresh classroom" title="Refresh classroom">${icon('reset')}</button><button data-do="logout">Sign out</button>`:''}
  </div>`;
@@ -2098,7 +2100,7 @@ function projectStatus(i){
  return !r?'Not started':r.stage===2?'Complete':r.stage===1?'Quiz in progress':'Working on tasks';
 }
 function storageNote(){
- return `<p class="storage">${icon('saved')}${hosted?'Signed in · Shared classroom':localOK?'Profiles and assignments are stored in this browser on this device.':'Browser storage is unavailable. Work will be lost when you close this page.'}</p>`;
+ return `<p class="storage">${icon('saved')}${hosted?'Signed in · Shared classroom':!localOK?'Browser storage is unavailable. Work will be lost when you close this page.':solo?'Practice is saved only in this browser. Your tutor cannot see it.':'Profiles and assignments are stored in this browser on this device.'}</p>`;
 }
 function projectHeading(p,i){
  return `<div class="caseHead"><span class="caseMark">${icon(p.symbol)}</span><div><div class="eyebrow">Project 0${i+1} &nbsp; · &nbsp; ${p.minutes} min</div><h2>${p.name}</h2></div></div>`;

@@ -30,6 +30,7 @@ function render(mode,message=''){
       <button type="submit" class="primary">${button}</button>
      </form>`:''}
      <p id="authMessage" role="status"></p>
+     ${mode==='login'||!interactive?'<a class="practiceLink" href="/practice/">Practise without signing in</a>':''}
      ${mode==='login'&&!emailLinks?'<p class="entrySwitch">Need an account or a password reset? Contact your tutor.</p>':mode==='login'?'<div class="entrySwitch">New to SheetSprout? <button data-mode="signup">Create account</button></div>':mode==='password'?'':interactive?'<div class="entrySwitch"><button data-mode="login">Back to sign in</button></div>':'<button class="outline" id="retryAccount">Try again</button>'}
    </section>
  </div>`;

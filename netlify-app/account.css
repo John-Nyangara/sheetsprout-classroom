@@ -19,6 +19,7 @@
 .entrySwitch{border-top:1px solid var(--line);padding-top:21px;text-align:center;margin-top:24px;font-size:.95rem;color:var(--muted)}
 .entryCard #authMessage:not(:empty){margin:16px 0 10px;border-radius:9px;padding:12px;background:#f1f7ef;color:#2a5442;font-size:.93rem}
 .entryCard #authMessage:empty{display:none}
+.practiceLink{display:block;text-align:center;color:var(--deep);font-weight:650;margin-top:18px;font-size:.94rem}
 @media(max-width:750px){
  #entry{padding:26px 5%}
  .entryGrid{display:block;max-width:445px}

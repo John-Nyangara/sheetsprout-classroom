@@ -20,7 +20,7 @@ This preview uses fictional accounts and a temporary PostgreSQL database on the 
 
 Keep the repository private. Only the compiled frontend in `netlify-app/dist` belongs on the public website.
 
-1. In [Netlify](https://app.netlify.com/) import the GitHub repository. The root `netlify.toml` sets the frontend base, build and publish folders. Reserve the final site name and copy the HTTPS site origin. The first deploy will show a setup message until you set the API address.
+1. In [Netlify](https://app.netlify.com/) import the GitHub repository. The root `netlify.toml` sets the frontend base, build and publish folders. Reserve the final site name and copy the HTTPS site origin. The first deploy opens individual practice until you set the API address. The `/practice/` page always stores progress in that browser only. It does not send homework to the tutor.
 2. Create a new [Supabase project](https://supabase.com/dashboard/new) near the Render region. Store the database password privately. In Authentication, create a confirmed tutor user with your own email. Copy the account UUID. Set the Site URL and allowed redirect URL to the Netlify URL. Leave email confirmation enabled for signups.
 3. Create a [Render Blueprint](https://dashboard.render.com/blueprint/new) from this repository. Select the main branch and use the included `render.yaml`. Set the values listed below in the Render environment. The server prepares a private PostgreSQL schema on startup. Keep this schema outside Supabase's exposed schemas.
 4. Check the Render service URL ending in `/health` for `{"ok":true}`. Set `RENDER_API_URL` on Netlify to the Render HTTPS service origin, without a trailing slash or path. Rebuild Netlify.
